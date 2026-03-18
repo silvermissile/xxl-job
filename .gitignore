@@ -1,7 +1,255 @@
-.idea
+# ================================
+# XXL-JOB 项目 Git 忽略配置
+# ================================
+
+# ================================
+# Maven 相关
+# ================================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ================================
+# IDE 相关
+# ================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.idea_modules/
+
+# Eclipse
 .classpath
 .project
-*.iml
-target/
+.settings/
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+
+# ================================
+# Cursor AI 相关
+# ================================
+# Cursor AI 配置文件（个人配置，不提交）
+# 注意：.cursorrules 是项目规范，建议提交
+# 如果 .cursorrules 是个人配置，请取消下面的注释
+# .cursorrules
+
+# Cursor 缓存和临时文件
+.cursor/mcp.json
+.cursor-tutor/
+*.cursor-*
+.cursorrules
+
+# AI 生成的临时文件
+.ai/
+.copilot/
+
+# ================================
+# 本地环境配置
+# ================================
+# 项目本地环境配置（不应提交，避免泄露敏感信息）
+.jdk17
+.kubectl
+.env
+.env.local
+.env.*.local
+*.env
+
+doc/dev/
+
+# 本地数据库配置
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+
+# 本地日志目录
+logs/
+*.log
+*.log.*
+
+# 临时文件
+temp/
+tmp/
+*.tmp
+
+# ================================
+# 编译输出
+# ================================
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# ================================
+# 系统文件
+# ================================
+# macOS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ================================
+# 版本控制
+# ================================
+.git/
 .gitattributes
+
+# ================================
+# 包管理器
+# ================================
+# Node.js (前端资源)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ================================
+# 测试相关
+# ================================
+# 测试覆盖率报告
+coverage/
+*.cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# JUnit
+TEST-*.xml
+
+# ================================
+# 部署相关
+# ================================
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Kubernetes
+*.kubeconfig
+*kubeconfig*
+.kube/
+k8s-config/
+
+# ================================
+# 数据库相关
+# ================================
+# H2 数据库文件
+*.db
+*.h2.db
+
+# SQLite
+*.sqlite
+*.sqlite3
+
+# ================================
+# 安全敏感文件
+# ================================
+# 密钥和证书
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.truststore
+
+# 密码和凭证
+credentials.yml
+secrets.yml
+secret.properties
+
+# ================================
+# 其他
+# ================================
+# 备份文件
+*.backup
+*.old
+*-backup.*
+
+# Patch 文件
+*.patch
+*.diff
+
+# 压缩文件（项目内部生成的）
+*.7z
+*.dmg
+*.gz
+*.iso
+*.tar
+*.tgz
+*.bz2
+
+# 生成的文档
+docs/_build/
+site/
+
+# 缓存文件
+.cache/
+*.cache
+
+# ================================
+# 项目特定忽略
+# ================================
+# XXL-JOB 任务执行日志
+xxl-job-executor-samples/**/jobhandler/
+xxl-job-executor-samples/**/gluesource/
+
+# 上传的临时文件
+uploads/
+upload/
+
+# 运行时数据
+data/
+*.pid
